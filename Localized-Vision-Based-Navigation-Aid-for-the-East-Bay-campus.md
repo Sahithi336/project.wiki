@@ -48,6 +48,7 @@ The experiments done by Hosei University were split into two parts: detection ex
 R-CNN, and localization experiments were about using the landmark detection results on FFNN to get localization results.
 
 We will be doing something similar to test both our combined model’s landmark recognition F1 as well as its relative localization accuracy.
+![](https://user-images.githubusercontent.com/116415630/204565057-c60b6e9b-5628-4449-90ef-b2bc59a64770.jpg)
 # 4)	GUI Interface
 
 We intend to make a simple, one-screen Android app. The initial screen should be a live camera view on the top half of the phone, with boxes drawn on the screen to indicate recognized landmarks. The bottom of the screen will show a miniature map of the CSUEB campus with a directional marker placed where we think the user is, as well as three text fields for latitude, longitude, and compass orientation in degrees.
