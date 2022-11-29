@@ -40,6 +40,7 @@ magnetic-referenced image direction (compass orientation). The compass orientati
 
 
 # 3.2)	System Design
+![](https://user-images.githubusercontent.com/116415630/204564545-d560c960-2357-4724-8e76-f2e95986bd92.jpg)
 
 # 3.3)	Experimentation
 
