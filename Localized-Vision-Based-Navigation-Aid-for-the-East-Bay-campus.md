@@ -9,7 +9,7 @@ vision-based aid.
 
 Our goal is to train a model to accurately recognize landmarks around the CSU East Bay Campus, load it into an app, then from a device camera’s live preview frame use the landmarks in vision to attempt to locate the user on the campus and provide their relative location and orientation (lat/long, compass direction) on campus. When indoors or without obvious landmarks, our model will attempt a best guess.
 
-# 1.1)	Input
+## 1.1)	Input
 
 The input to our CNN model training will be a significant number of labelled and geotagged images of the landmarks around campus. We’ll go around campus, take ~25 pictures of each building from a variety of angles (while sticking to the ‘normal’ pathways around campus), then label each picture with the landmark and its name. This will train both the CNN landmark detector as well as the feedforward NN for geolocation.
 
