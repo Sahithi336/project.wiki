@@ -15,7 +15,7 @@ The input to our CNN model training will be a significant number of labelled and
 
 The input to the phone app will be the device’s camera live preview frame as they walk around the campus. We will likely stick to locating people on the pathways around campus and the interiors of the more popular buildings, instead of anywhere campus visitors wouldn’t ordinarily be.
 
-# 1.2)	Output
+## 1.2)	Output
 
 The CNN model’s output will be the landmarks detected in the camera buffer, while the feedforward NN will output a proposed geolocation. The app will present both drawn boxes over the camera frame boxing the landmarks in vision as well as a miniature map overlay of the CSUEB campus, with lat/long values and compass orientation overlaid in text.
 
@@ -31,7 +31,7 @@ In this proposed method, Faster RCNN deals with the detection of landmarks in th
 We will train both the Faster RCNN and FFNN models and load them in a pipeline. From the device camera buffer, we will attempt to infer landmarks from the RCNN. If a landmark is found, there is a good chance we will get a close match to one of the reference images and specific angles in the training set from the FFNN’s geolocation. If no landmarks are found, we will have to best-guess based off of generic features in the camera buffer, matching against the
 no-landmark images in the training set. Given the experience of both the mail.ru and the CERTH teams, this is unlikely to be promising at the hyperlocal level (the parking lots probably look pretty similar).
 
-# 3.1)	Datasets
+## 3.1)	Datasets
 
 Dataset used in the training of the Faster R-CNN and FFNN will be the set of around 500-600 images with geotags and labeled bounding boxes, composing representative images of the buildings around campus (as well as some pictures taken without any landmarks in view), taken from the ordinary pathways around campus. The images will be taken by a smartphone camera in the California State University, East Bay Campus, and resized appropriately for training.
 Images will be tagged with geotags at the time taken by the camera. Implemented geotags include latitude angle, latitude reference, longitude angle, longitude reference, and
@@ -39,10 +39,10 @@ magnetic-referenced image direction (compass orientation). The compass orientati
 
 
 
-# 3.2)	System Design
+## 3.2)	System Design
 ![](https://user-images.githubusercontent.com/116415630/204564545-d560c960-2357-4724-8e76-f2e95986bd92.jpg)
 
-# 3.3)	Experimentation
+## 3.3)	Experimentation
 
 The experiments done by Hosei University were split into two parts: detection experiments and localization experiments. Detection experiments focused on landmark detection using Faster
 R-CNN, and localization experiments were about using the landmark detection results on FFNN to get localization results.
