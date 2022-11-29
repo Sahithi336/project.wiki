@@ -2,7 +2,7 @@
 
 Seng Heng, Divyam Mahendrabhai Contractor, Meghan Jen, Sahithi Babulgama
 
-# 1) 1)	Goal
+# 1) Goal
 
 When people normally navigate without the use of a Google Maps type app, they usually do so with visually recognizable landmarks. When a user is either unfamiliar with the local landmarks or is visually impaired, navigation becomes significantly more challenging. Our goal is to help people who are either visually impaired or new to campus navigate the map through a
 vision-based aid.
@@ -54,6 +54,10 @@ We will be doing something similar to test both our combined model’s landmark 
 # 4)	GUI Interface
 
 We intend to make a simple, one-screen Android app. The initial screen should be a live camera view on the top half of the phone, with boxes drawn on the screen to indicate recognized landmarks. The bottom of the screen will show a miniature map of the CSUEB campus with a directional marker placed where we think the user is, as well as three text fields for latitude, longitude, and compass orientation in degrees.
+
+
+
+![](https://user-images.githubusercontent.com/116415630/204566269-f4a609e4-611d-4626-a9b4-9b4f609cd967.jpg)
 
 # 5)	References
 
