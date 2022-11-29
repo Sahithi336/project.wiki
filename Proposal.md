@@ -1,4 +1,4 @@
-# Proposal
+
 
 Seng Heng, Divyam Mahendrabhai Contractor, Meghan Jen, Sahithi Babulgama
 
